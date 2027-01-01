@@ -74,7 +74,7 @@ const CONFIG = {
   ],
   profile: photo('me'),
   quick: [
-    'B.Tech CSE (Data Science), RGPV Bhopal, 2024–2028.',
+    'B.Tech CSE (Data Science), SoIT, RGPV Bhopal, 2024–2028.',
     'Built Forever Drawer, Books For All, DocMind, GradientLab, NeuroViz and more.',
     'AceHack 5.0 Best All Girls Team; 6th overall of 250+ teams.',
     'NPTEL Python for Data Science: 85%, Silver + Elite, top 5%.',
@@ -90,7 +90,7 @@ const SECTIONS = [
     items: [
       {
         ...photo('about'),
-        text: 'I’m Divyanshi, a B.Tech CSE (Data Science) student at RGPV, Bhopal. I learn best by building, so I turn ideas that feel abstract into things you can click and watch. I also design: interfaces in Figma, graphics and motion in Canva.',
+        text: 'I’m Divyanshi, a B.Tech CSE (Data Science) student at School of Information Technology, RGPV, Bhopal. I learn best by building, so I turn ideas that feel abstract into things you can click and watch. I also design: interfaces in Figma, graphics and motion in Canva.',
       },
       {
         title: 'Education',
