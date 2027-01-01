@@ -9,21 +9,21 @@ const PHOTOS = {
   me: ['about-me.png'] /* welcome card */,
   about: ['about-me.png'] /* About me panel */,
 
-  foreverDrawer: [],
-  tarangini: [],
-  booksForAll: [],
-  docMind: [],
+  foreverDrawer: ['forever-drawer.png'],
+  tarangini: ['tarangini.png'],
+  booksForAll: ['books-for-all.png'],
+  docMind: ['docmind-qna.png'],
 
-  gradientLab: [],
-  neuroViz: [],
+  gradientLab: ['gradient-lab.png'],
+  neuroViz: ['neuroviz.png'],
   loanApproval: false,
   movieRecommendation: false,
   colourClassifier: false,
 
-  aceHack: [],
-  nptel: [],
-  droneCourse: [],
-  design: [],
+  aceHack: ['acehack.png'],
+  nptel: ['nptel.png'],
+  droneCourse: ['drone-monitoring.png'],
+  design: ['branding-portfolio.png'],
   /* gallery: six boxes; more appear if you add more photos */
   gallery: [],
 };
