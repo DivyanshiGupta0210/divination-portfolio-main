@@ -1,9 +1,3 @@
-/* ============================================================
-   EVERYTHING YOU MIGHT WANT TO CHANGE IS IN THIS FILE.
-   Steps 1 to 3 are the usual edits: photos, links and resume.
-   Step 4 is the text of the page.
-   ============================================================ */
-
 /* ---------- 1. PHOTOS ----------
    Put picture files in the folder  assets/images/  and type only the file name here.
      []                     dashed placeholder box
@@ -12,8 +6,8 @@
      false                  no photo and no box
    Names must match exactly, including capital letters. */
 const PHOTOS = {
-  me: [] /* welcome card */,
-  about: [] /* About me panel */,
+  me: [about-me.png] /* welcome card */,
+  about: [about-me.png] /* About me panel */,
 
   foreverDrawer: [],
   tarangini: [],
@@ -144,7 +138,7 @@ const SECTIONS = [
     items: [
       {
         title: 'Forever Drawer',
-        sub: 'Little things for someone you love, sent as one link.',
+        sub: 'Little things for someone special, sent as one link.',
         ...photo('foreverDrawer'),
         links: LINKS.foreverDrawer,
         points: [
