@@ -6,8 +6,8 @@
      false                  no photo and no box
    Names must match exactly, including capital letters. */
 const PHOTOS = {
-  me: [about-me.png] /* welcome card */,
-  about: [about-me.png] /* About me panel */,
+  me: ['about-me.png'] /* welcome card */,
+  about: ['about-me.png'] /* About me panel */,
 
   foreverDrawer: [],
   tarangini: [],
