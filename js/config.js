@@ -1,13 +1,6 @@
-/* ---------- 1. PHOTOS ----------
-   Put picture files in the folder  assets/images/  and type only the file name here.
-     []                     dashed placeholder box
-     ['a.jpg']              one photo
-     ['a.jpg', 'b.jpg']     several photos, shown in this order
-     false                  no photo and no box
-   Names must match exactly, including capital letters. */
 const PHOTOS = {
-  me: ['about-me.png'] /* welcome card */,
-  about: ['about-me.png'] /* About me panel */,
+  me: ['about-me.png'],
+  about: ['about-me.png'],
 
   foreverDrawer: ['forever-drawer.png'],
   tarangini: ['tarangini.png'],
@@ -24,14 +17,10 @@ const PHOTOS = {
   nptel: ['nptel.png'],
   droneCourse: ['drone-monitoring.png'],
   design: ['branding-portfolio.png'],
-  /* gallery: six boxes; more appear if you add more photos */
   gallery: [],
 };
+ 
 
-/* ---------- 2. LINKS ----------
-   Replace the address between the quotes.
-   For a project, each link is ['Button text', 'address'].
-   Add another pair to get another button. */
 const GH = 'https://github.com/DivyanshiGupta0210/';
 const EMAIL = 'divyanshigupta0210@gmail.com';
 const LINKEDIN = 'https://www.linkedin.com/in/divyanshi-gupta-b89389326/';
@@ -39,7 +28,6 @@ const GITHUB = 'https://github.com/DivyanshiGupta0210';
 const BRANDING = 'https://divination-branding-portfolio.vercel.app/';
 
 const LINKS = {
-  /* add ['Live', 'https://...'] in front when you have it */
   foreverDrawer: [['GitHub', GH + 'forever-drawer']],
   tarangini: [
     ['Demo', 'https://www.youtube.com/watch?v=6PdV1mVhfIk'],
@@ -64,12 +52,10 @@ const LINKS = {
   colourClassifier: [['GitHub', GH + 'knn-color-selector']],
 };
 
-/* ---------- 3. RESUME ----------
-   Save your PDF as  assets/resume.pdf  and change false to true. */
+
 const RESUME = { show: false, file: 'assets/resume.pdf' };
 
-/* ---------- 4. TEXT ---------- */
-/* turns a PHOTOS entry into what the page needs (nothing to edit here) */
+
 const photo = (key) => ({
   hasImage: PHOTOS[key] !== false,
   images: (PHOTOS[key] || []).map((file) => 'assets/images/' + file),
@@ -275,8 +261,9 @@ const SECTIONS = [
       },
       {
         title: 'Graphic Design Head, GraphiXel',
+        sub: 'Led GraphiXel - Graphic Design Wing · Growth Driven Pioneers',
         hasImage: false,
-        points: ['Taught a 2-day Figma UI/UX session in first year.'],
+        points: ['Conducted and taught at a 2-day online Figma UI/UX session "Vision Craft" for students from multiple fields and institutes, in my first year of Engineering.'],
       },
       { title: 'Student Volunteer', sub: 'Training and Placement Cell, UIT-RGPV', hasImage: false },
     ],
