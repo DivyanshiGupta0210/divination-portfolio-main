@@ -90,7 +90,7 @@ const SECTIONS = [
     items: [
       {
         ...photo('about'),
-        text: 'I’m Divyanshi, a B.Tech CSE (Data Science) student at School of Information Technology, RGPV, Bhopal. I learn best by building, so I turn ideas that feel abstract into things you can click and watch. I also design: interfaces in Figma, graphics and motion in Canva.',
+        text: 'I’m Divyanshi, a B.Tech CSE (Data Science) student. I learn best by building, so I turn ideas that feel abstract into things you can click and watch. I also design: interfaces in Figma, graphics and motion in Canva.',
       },
       {
         title: 'Education',
