@@ -1,20 +1,25 @@
-<<<<<<< HEAD
-# Portfolio garden
-Open index.html in a desktop browser. HTML, CSS, JavaScript and Three.js (bundled in js/vendor); no build step.
-Drag to look around (60 degrees each way), click a flower to open its section.
+# Divyanshi Gupta · Flower garden portfolio
 
-- Text, links, image slots: js/config.js
-- Flower shapes and colours: js/flora.js (drawn in code, no photos); positions and heights: HEROES in js/scene.js
-- Colours and fonts: css/style.css
-- Resume: save as assets/resume.pdf and set hasResume:true
-- Fonts: Space Grotesk and JetBrains Mono, bundled in assets/fonts (licences included)
-- Breeze: `bend` in the plant shader, js/scene.js
+Open `index.html` in a browser. No build step is needed.
+
+## Quick edits (all in `js/config.js`)
+
+| To change | Where to put the file | What to edit |
+|---|---|---|
+| Photos | `assets/images/` | Step 1, `PHOTOS` |
+| Project, email and social links | nothing to add | Step 2, `LINKS`, `EMAIL`, `LINKEDIN`, `GITHUB`, `BRANDING` |
+| Resume | `assets/resume.pdf` | Step 3, set `show: true` |
+| Page text | nothing to add | Step 4 |
+
+**Photo example:** save `assets/images/forever-1.jpg`, then write
+`foreverDrawer: ['forever-1.jpg'],`
+
+**Live link example:**
+`foreverDrawer: [['Live', 'https://your-site.vercel.app/'], ['GitHub', GH + 'forever-drawer']],`
+
+**Tab icon:** `assets/images/icon.png`
 
 ## Rendering (js/fx.js)
 Terrain noise + droplet erosion, lighting (PBR, sky/ground bounce, subsurface), soft shadows, haze and mist,
 particles, and the final passes (ambient occlusion, light shafts, bloom, colour grade).
 If frames are slow the page drops effects by itself. Force it by adding ?q=low or ?q=high to the address.
-=======
-# divination-portfolio-main
-portfolio
->>>>>>> a4089da2e2a6027ac605d05b37485f7c311bd629
