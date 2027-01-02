@@ -975,13 +975,3 @@ body:has(#intro:not([hidden])) #readBtn {
   background: #3399991a;
   border-radius: 14px;
 }
-/* every photo and placeholder sits in the middle of its cell, never against the top */
-.grid {
-  align-items: center;
-  justify-items: center;
-}
-.grid .ph,
-#reader .grid img.ph {
-  align-self: center;
-  justify-self: center;
-}
