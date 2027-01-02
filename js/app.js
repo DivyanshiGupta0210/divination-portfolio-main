@@ -236,7 +236,7 @@ function init() {
     $('intro').hidden = true;
     open(-1);
   };
-  $('quickBtn').onclick = () => {
+  $('quickBtn').onclick = $('readBtn').onclick = () => {
     $('reader').hidden = false;
     $('reader').scrollTop = 0;
   };
