@@ -946,15 +946,7 @@ body:has(#intro:not([hidden])) #readBtn {
   margin-bottom: 18px;
 }
 
-/* gallery: equal square cells; every photo sits centred in its cell, whole, whatever its shape */
-.grid {
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 10px;
-}
-#reader .grid {
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 12px;
-}
+/* gallery: the original layout, three columns of square tiles filled edge to edge */
 .grid .ph,
 .grid img.ph,
 #reader .grid img.ph {
@@ -963,15 +955,8 @@ body:has(#intro:not([hidden])) #readBtn {
   height: auto;
   max-width: 100%;
   max-height: none;
-  min-width: 0;
-  min-height: 0;
   margin: 0;
   aspect-ratio: 1;
-}
-.grid img.ph {
-  object-fit: contain;
+  object-fit: cover;
   object-position: center;
-  padding: 8px;
-  background: #3399991a;
-  border-radius: 14px;
 }
